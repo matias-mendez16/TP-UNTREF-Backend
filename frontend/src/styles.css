@@ -1,0 +1,39 @@
+:root { --bg:#f4f7f5; --panel:#ffffff; --text:#18302b; --muted:#5f746f; --primary:#1f7a66; --primary2:#155748; --danger:#b94a48; --border:#dce7e3; --ok:#e8f5ef; --err:#fdecea; }
+* { box-sizing:border-box; }
+body { margin:0; font-family: "Segoe UI", system-ui, sans-serif; background:linear-gradient(180deg,#eef5f2,#f7faf9); color:var(--text); }
+.contenedor { max-width:1100px; margin:0 auto; padding:24px; }
+.hero, .barra { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:20px; }
+.hero { flex-direction:column; align-items:flex-start; }
+h1,h2,p { margin:0; }
+h1 { font-size:2rem; } h2 { margin-bottom:12px; font-size:1.2rem; }
+.panel { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:20px; box-shadow:0 4px 18px rgba(24,48,43,.05); }
+.auth { max-width:520px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.form { display:flex; flex-direction:column; gap:12px; margin-top:12px; }
+.form.inline { flex-direction:row; align-items:end; flex-wrap:wrap; }
+.campo { display:flex; flex-direction:column; gap:4px; font-size:.9rem; flex:1; min-width:160px; }
+input, select, button { font:inherit; padding:10px 12px; border-radius:8px; border:1px solid var(--border); }
+button { background:var(--primary); color:#fff; border:none; cursor:pointer; font-weight:600; }
+button:hover:not(:disabled) { background:var(--primary2); }
+button:disabled { opacity:.6; cursor:not-allowed; }
+button.secundario { background:#eef3f1; color:var(--text); border:1px solid var(--border); }
+button.peligro { background:var(--danger); }
+.tabs { display:flex; gap:8px; margin-bottom:8px; }
+.tabs button { flex:1; background:#eef3f1; color:var(--text); border:1px solid var(--border); }
+.tabs button.activo { background:var(--primary); color:#fff; }
+.mensaje { padding:10px 12px; border-radius:8px; margin:10px 0; font-size:.95rem; }
+.mensaje.error { background:var(--err); color:#7a2222; }
+.mensaje.ok { background:var(--ok); color:#1a5a45; }
+.muted, .ayuda { color:var(--muted); font-size:.9rem; }
+.ayuda { margin-top:12px; }
+.slots, .lista { display:flex; flex-direction:column; gap:10px; margin-top:12px; }
+.slot, .turno { display:flex; justify-content:space-between; gap:12px; align-items:center; padding:12px; border:1px solid var(--border); border-radius:10px; }
+.slot.disponible { border-color:#bfe0d2; background:#f7fcfa; }
+.badge { padding:4px 8px; border-radius:999px; background:#eef3f1; font-size:.8rem; }
+.resultado { margin-top:14px; }
+@media (max-width: 900px) { .grid { grid-template-columns:1fr; } .barra { flex-direction:column; align-items:flex-start; } }
+
+.acciones { display:flex; gap:8px; flex-wrap:wrap; }
+.turno h3, .turno p { margin:0; }
+.slot.ocupado { opacity:.75; background:#fafafa; }
+select:disabled, input:disabled { background:#f3f3f3; }
